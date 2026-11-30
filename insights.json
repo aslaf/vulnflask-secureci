@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T21:06:50.182588+00:00",
+  "generated": "2026-11-30T20:55:30.950760+00:00",
   "counts": {
     "critical": 0,
     "high": 0,
@@ -40,16 +40,12 @@
     }
   },
   "categories": {
-    "Secrets": 18,
-    "Misconfigurations": 30,
+    "Secrets": 24,
+    "Misconfigurations": 35,
     "Dependencies": 38,
-    "Access Control": 25
+    "Access Control": 14
   },
   "history": [
-    {
-      "ts": "2026-10-19T16:22:14.941930+00:00",
-      "score": 22
-    },
     {
       "ts": "2026-10-26T14:55:32.231010+00:00",
       "score": 22
@@ -84,6 +80,10 @@
     },
     {
       "ts": "2026-11-23T21:06:50.182608+00:00",
+      "score": 22
+    },
+    {
+      "ts": "2026-11-30T20:55:30.950785+00:00",
       "score": 22
     }
   ]
